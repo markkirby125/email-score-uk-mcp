@@ -3,15 +3,31 @@
   "name": "email-score-uk",
   "displayName": "Email Score UK",
   "version": "1.0.0",
-  "description": "Check any domain's email security (SPF, DKIM, DMARC and blocklists) with Email Score UK, and explain the result in plain English.",
-  "author": { "name": "Paul Kirby", "url": "https://emailscore.uk/about/" },
+  "description": "Free DMARC MCP server and skill: check any domain's SPF, DKIM, DMARC and blocklists with Email Score UK, explained in plain English.",
+  "author": {
+    "name": "Paul Kirby",
+    "url": "https://emailscore.uk/about/"
+  },
   "homepage": "https://emailscore.uk/ai-assistants/",
   "repository": "https://github.com/markkirby125/email-score-uk-mcp",
   "license": "MIT",
-  "keywords": ["email security", "dmarc", "spf", "dkim", "deliverability", "spoofing", "mcp"],
+  "keywords": [
+    "dmarc",
+    "spf",
+    "dkim",
+    "email security",
+    "email authentication",
+    "mcp server",
+    "deliverability",
+    "spoofing"
+  ],
   "documentationUrl": "https://emailscore.uk/ai-assistants/",
   "supportUrl": "https://emailscore.uk/about/",
   "privacyPolicyUrl": "https://emailscore.uk/privacy/",
   "termsOfServiceUrl": "https://emailscore.uk/terms/",
-  "network": { "hosts": ["emailscore.uk"] }
+  "network": {
+    "hosts": [
+      "emailscore.uk"
+    ]
+  }
 }
