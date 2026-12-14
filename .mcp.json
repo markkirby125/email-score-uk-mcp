@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "emailscore-uk": {
+      "type": "http",
+      "url": "https://emailscore.uk/mcp"
+    }
+  }
+}

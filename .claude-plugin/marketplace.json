@@ -1,0 +1,12 @@
+{
+  "name": "email-score-uk",
+  "description": "Email Score UK: free email security checks for AI assistants",
+  "owner": { "name": "Paul Kirby", "url": "https://emailscore.uk/" },
+  "plugins": [
+    {
+      "name": "email-score-uk",
+      "source": "./",
+      "description": "Check a domain's SPF, DKIM and DMARC with Email Score UK and explain the result in plain English"
+    }
+  ]
+}
