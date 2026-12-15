@@ -17,7 +17,7 @@ All four tools only read public DNS records. Nothing on the domain is changed an
 
 | Tool | What it does |
 | --- | --- |
-| `check_domain` | Scores SPF, DKIM and DMARC out of 100 with a grade, checks Spamhaus, Barracuda and SpamCop, and says what to fix |
+| `check_domain` | Scores SPF, DKIM and DMARC out of 100 with a grade, checks the Barracuda and SpamCop blocklists, and says what to fix |
 | `check_spf` | Reads the SPF record line by line, follows every include and counts DNS lookups against the limit of 10 (RFC 7208) |
 | `check_dmarc` | Explains the DMARC policy, reporting addresses and every tag, including the RFC 9989 changes |
 | `check_dkim` | Finds DKIM keys at common selectors, or at a selector you give, with key type and RSA size (RFC 8301) |
