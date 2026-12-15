@@ -2,7 +2,7 @@
 
 <!-- mcp-name: uk.emailscore/email-score-uk -->
 
-A free DMARC MCP server for Claude, ChatGPT, Cursor and other MCP clients. Ask your assistant about any domain and [Email Score UK](https://emailscore.uk/) scores its SPF, DKIM and DMARC out of 100, checks three blocklists and says what to fix. It's hosted, so there's nothing to install, and there's no sign-up or API key.
+A free DMARC MCP server for Claude, ChatGPT, Cursor and other MCP clients. Ask your assistant about any domain and [Email Score UK](https://emailscore.uk/) scores its SPF, DKIM and DMARC out of 100, checks two blocklists and says what to fix. It's hosted, so there's nothing to install, and there's no sign-up or API key.
 
 This repository holds:
 
